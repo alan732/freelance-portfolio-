@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F5F4EF;
+  --surface: #FFFFFF;
+  --surface-alt: #ECEAE3;
+  --text-primary: #20211F;
+  --text-secondary: #77776F;
+  --border: #E2E0D7;
+  --accent: #A77D5D;
+}
+
+.dark {
+  --bg: #151615;
+  --surface: #1D1F1D;
+  --surface-alt: #242623;
+  --text-primary: #F2F0E9;
+  --text-secondary: #AAA99F;
+  --border: #353731;
+  --accent: #C5A17C;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-dm-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition: background-color 220ms ease, color 220ms ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--bg);
+}
