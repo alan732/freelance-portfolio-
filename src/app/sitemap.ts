@@ -4,6 +4,8 @@ import { portfolioProjects } from "@/data/projects";
 import { seoDemoReports } from "@/data/seo-data";
 import { socialCampaigns } from "@/data/social-data";
 
+export const dynamic = "force-static";
+
 const BASE = siteConfig.url;
 
 export default function sitemap(): MetadataRoute.Sitemap {
